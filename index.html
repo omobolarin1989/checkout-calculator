@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./style.css" />
+    <title>Document</title>
+  </head>
+
+  <body
+    class="lg:bg-[#223850] bg-[#0e59ab] text-[#F8F9F9] "
+  >
+    <main class="lg:w-[100%] w-[100%] lg:h-[100vh] h-[100vh] lg:flex flex lg:flex-col flex-col lg:justify-center justify-center lg:items-center items-center lg:gap-[20px] gap-[20px]">
+      <h2 class="lg:text-[40px] text-[30px] lg:font-[700] font-[500]">Checkout Calculator</h2>
+
+      <div class="input-section lg:flex flex lg:flex-row flex-col lg:gap-[30px] gap-[20px]">
+
+        <div class="input-section1">
+        <label class="lg:mr-[5px] mr-[10px] lg:text-[25px] text-[20px]">Item1 Price: </label>
+        <input type="number" placeholder="Please enter Price" id="price1" class="lg:py-[15px] py-[10px] lg:bg-[#c1c2b8] bg-[#c1c2b8] lg:text-[25px] text-[18px] lg:text-[#333333] text-[#333333] lg:font-[700] font-[500] pl-[10px] rounded-[10px] border-[none]"/>
+        </div>
+
+
+        <div class="input-section2">
+        <label class="lg:mr-[5px] mr-[10px] lg:text-[25px] text-[20px]">Item2 Price: </label>
+        <input type="number" placeholder="Please Enter Price" id="price2" class="lg:py-[15px] py-[10px] lg:bg-[#c1c2b8] bg-[#c1c2b8] lg:text-[25px] text-[18px] lg:text-[#333333] text-[#333333] lg:font-[700] font-[500] pl-[10px] rounded-[10px] border-[none]"/>
+        </div>
+
+
+      </div>
+
+        <div class="button-section">
+            <button class="rounded-[10px] bg-[#ffffff] lg:py-[15px] lg:px-[40px] py-[10px] px-[30px] text-[#223850] font-[800]">Calculate Total</button>
+        </div>
+      <h3 id="grand-total" class="text-center text-[20px] font-[700]"></h3>
+    </main>
+
+    <script src="./main.js"></script>
+  </body>
+</html>
